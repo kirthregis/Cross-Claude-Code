@@ -12,6 +12,7 @@ styles = styles.replace(
     f'url("data:image/jpeg;base64,{crowd_image}")',
 )
 data = (APP / "game-data.js").read_text()
+crowd = (APP / "crowd.js").read_text()
 app = (APP / "app.js").read_text()
 app = app.replace(
     "if('serviceWorker'in navigator&&location.protocol!=='file:')navigator.serviceWorker.register('sw.js').catch(()=>{});",
@@ -25,8 +26,8 @@ html = html.replace(
     f"<style>\n{styles}\n</style>",
 )
 html = html.replace(
-    '<script src="game-data.js"></script><script src="app.js"></script>',
-    f"<script>\n{data}\n</script><script>\n{app}\n</script>",
+    '<script src="game-data.js"></script><script src="crowd.js"></script><script src="app.js"></script>',
+    f"<script>\n{data}\n</script><script>\n{crowd}\n</script><script>\n{app}\n</script>",
 )
 
 # In a one-file edition, the offline button saves a fresh standalone HTML file
@@ -38,7 +39,7 @@ if old not in html:
 html = html.replace(old, new)
 
 # Ensure no external runtime assets remain.
-if 'src="app.js"' in html or 'src="game-data.js"' in html or 'href="styles.css"' in html:
+if any(token in html for token in ('src="app.js"', 'src="game-data.js"', 'src="crowd.js"', 'href="styles.css"')):
     raise SystemExit("MoveMe.html still has external runtime dependencies")
 
 (APP / "MoveMe.html").write_text(html)

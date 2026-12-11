@@ -11,7 +11,7 @@ ALTERNATIVE FOLDER BUILD
 The modular files alongside the single-file edition are for development/expansion. You can open index.html from the extracted MoveMe folder in a current desktop browser. For easiest mobile use, choose the single MoveMe.html instead.
 
 GAME CONTENT
-Two decks, locally synthesized original loops, event crowd profiles, tier progression, BPM/tempo, cue preview, EQ, filters, trim, channel and crossfaders, master/sub/headphone controls, crowd energy and debrief. The dance-floor image is a bundled photorealistic AI-generated illustration, not a documentary photograph. No commercial recordings or runtime network assets are used. Web Audio starts after a user gesture; use safe playback levels.
+Two decks, locally synthesized original loops, event crowd profiles, tier progression, BPM/tempo, cue preview, EQ, filters, trim, channel and crossfaders, master/sub/headphone controls, crowd energy and debrief. The dance-floor plate is a bundled photorealistic AI-generated illustration, not a documentary photograph. A perspective-sorted 2.5D dancer layer animates swaying, raised hands, and jumping in response to crowd energy (the memorial profile stays restrained). No commercial recordings or runtime network assets are used. Web Audio starts after a user gesture; use safe playback levels.
 
 CONTROLS
 - Load a track, then Play. Use CUE for headphone preview, SYNC/BEATMATCH, jog wheels, tempo and channel faders.

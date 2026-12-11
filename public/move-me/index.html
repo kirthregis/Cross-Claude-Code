@@ -17,7 +17,7 @@
       <section class="scene-panel" aria-label="Venue crowd and set overview">
         <div class="scene-image"><div class="scene-photo" id="scenePhoto" aria-hidden="true"></div><div class="scene-wash"></div><div class="rig rig-left"></div><div class="rig rig-right"></div><div class="beam beam-a"></div><div class="beam beam-b"></div>
           <div class="scene-top"><span class="venue-tag"><span id="venueIcon">✳</span> <span id="venueName">THE GREEN ROOM</span></span><span class="crowd-count"><span class="tiny-live"></span><span id="crowdCount">248</span> IN THE ROOM</span></div>
-          <div class="crowd" id="crowd" aria-label="Animated crowd"></div>
+          <canvas class="crowd-canvas" id="crowdCanvas" aria-label="Animated dancers reacting to the mix"></canvas>
           <div class="booth-silhouette"></div>
           <div class="scene-bottom"><div class="crowd-read"><span class="crowd-profile" id="crowdProfile">24–38 · MIXED GENDERS · GLOBAL</span><span class="read-label">ROOM READ</span><strong id="roomRead">Feeling it</strong><span id="roomHint">They're waiting for a confident next move.</span></div><div class="energy-block"><div class="energy-head"><span>ROOM ENERGY</span><b id="energyValue">62</b></div><div class="energy-track"><div id="energyBar" class="energy-fill"></div><i class="target-mark"></i></div><div class="energy-scale"><span>FLAT</span><span>LOCKED IN</span><span>PEAK</span></div></div></div>
         </div>
@@ -55,6 +55,6 @@
   <dialog id="helpDialog" class="modal help-modal"><div class="modal-head"><div><span class="eyebrow">QUICK FIELD GUIDE</span><h2>Make the room move.</h2></div><button class="close-button" data-close="helpDialog">×</button></div><div class="help-grid"><div><b>01 / LISTEN FIRST</b><p>Choose a gig and scan the room's age range, backgrounds, and mood. Track fit matters more than volume.</p></div><div><b>02 / CUE & ALIGN</b><p>Load on the idle deck, press CUE to preview, then beatmatch or SYNC. Headphone cue is independent from the house.</p></div><div><b>03 / BLEND WITH INTENT</b><p>Start the incoming deck, use channel fader and crossfader. Swap low EQ instead of stacking bass. Land transitions near phrase points.</p></div><div><b>04 / ENGINEER THE ROOM</b><p>Keep master headroom. Big subs in a small room get uncomfortable; restraint protects clarity and comfort.</p></div><div><b>05 / HANDS ON</b><p>Touch jogs to nudge; keyboard: Space play/pause, ←/→ crossfade, Q/W deck faders, 1/2 cues, M mute audio.</p></div><div><b>OFFLINE / DOWNLOAD</b><p>Use “Download / Play Offline” for a portable zip. Unzip and open index.html. Internet is never needed.</p></div></div><div class="modal-foot"><span>All audio is synthesized locally with Web Audio.</span><button class="text-button" data-close="helpDialog">GOT IT</button></div></dialog>
 
   <div class="hand-cursor" id="handCursor" aria-hidden="true">☝</div><div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <script src="game-data.js"></script><script src="app.js"></script>
+  <script src="game-data.js"></script><script src="crowd.js"></script><script src="app.js"></script>
 </body>
 </html>
