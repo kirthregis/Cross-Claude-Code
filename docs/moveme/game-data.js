@@ -1,5 +1,5 @@
 /* Expandable offline content registry. Add event or track objects here; app core remains unchanged. */
-window.FLOOR_DATA={
+window.MOVEME_DATA={
   tiers:[
     {name:'Beginner',tolerance:1.6,decay:.12,feedback:.58,clarity:1.45, hint:true, transitionWindow:3.5},
     {name:'Intermediate',tolerance:1.15,decay:.2,feedback:.78,clarity:1.2,hint:true,transitionWindow:2.5},
@@ -36,4 +36,4 @@ window.FLOOR_DATA={
   /* Phase-two adapters deliberately stay inert: core game never contacts a network. */
   services:{leaderboard:{enabled:false,submit:async()=>({ok:false,reason:'offline-placeholder'})},packs:{enabled:false,list:async()=>[]},multiplayer:{enabled:false,connect:async()=>null}}
 };
-window.FLOOR_DATA.scenarios.forEach((s,i)=>{s.genderMix=['51% women · 46% men · 3% non-binary / other','48% women · 49% men · 3% non-binary / other','50% women · 47% men · 3% non-binary / other'][i%3];});
+window.MOVEME_DATA.scenarios.forEach((s,i)=>{s.genderMix=['51% women · 46% men · 3% non-binary / other','48% women · 49% men · 3% non-binary / other','50% women · 47% men · 3% non-binary / other'][i%3];});

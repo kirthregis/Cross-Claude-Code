@@ -1,18 +1,18 @@
-FLOOR / DJ ROOM READER
+MOVEME / DJ ROOM READER
 ======================
 Standalone DDJ-800-inspired DJ mixing and crowd-reading simulation.
 No account, cloud runtime, libraries, external assets, or network connection required.
 Audio is generated locally by the browser's Web Audio API. All included track names/music are original synthetic game content; no commercial recordings are bundled.
 
 PLAY ON A LAPTOP
-1. Download floor-dj-offline.zip and extract the folder.
-2. Open dj-floor/index.html in a current Chrome, Edge, Firefox, or Safari browser.
+1. Download MoveMe-offline.zip and extract the folder.
+2. Open MoveMe/index.html in a current Chrome, Edge, Firefox, or Safari browser.
 3. Select a gig, set length, and skill tier. Press AUDIO ON to enable generated sound (optional).
 4. The whole game works from local files. Your progress/high score is stored in that browser's local storage.
 
 PLAY ON ANDROID
 1. Transfer the ZIP to your phone (USB, Bluetooth, or any file transfer you prefer) and extract it with Files.
-2. Open dj-floor/index.html using Chrome or another modern browser. If your phone's file manager blocks local HTML, open it from a local-only static file server or use the hosted game once, then Add to Home screen; the PWA caches all game files for subsequent offline play. No internet is used by the game itself.
+2. Open MoveMe/index.html using Chrome or another modern browser. If your phone's file manager blocks local HTML, open it from a local-only static file server or use the hosted game once, then Add to Home screen; the PWA caches all game files for subsequent offline play. No internet is used by the game itself.
 3. Rotate to landscape for a controller-wide view; portrait is supported. Use touch for the jogs, knobs and faders. Two fingers can operate separate controls concurrently.
 
 OPTIONAL INSTALLABLE PWA (when hosted over HTTP(S))

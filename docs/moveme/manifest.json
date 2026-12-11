@@ -1,6 +1,6 @@
 {
-  "name": "FLOOR — DJ Room Reader",
-  "short_name": "FLOOR DJ",
+  "name": "MoveMe — DJ Room Reader",
+  "short_name": "MoveMe",
   "description": "Offline-first DDJ-800 mixing and crowd-reading simulator",
   "start_url": "./index.html",
   "scope": "./",

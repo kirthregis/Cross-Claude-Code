@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover,user-scalable=no">
   <meta name="theme-color" content="#0a0b10"><meta name="description" content="An offline-first DJ mixing and crowd-reading simulation for the Pioneer DJ DDJ-800.">
-  <link rel="manifest" href="manifest.json"><link rel="stylesheet" href="styles.css"><title>FLOOR / DJ Simulation</title>
+  <link rel="manifest" href="manifest.json"><link rel="stylesheet" href="styles.css"><title>MoveMe / DJ Simulation</title>
 </head>
 <body>
   <div class="app-shell">
     <header class="topbar">
-      <a class="brand" href="#" aria-label="Floor home"><span class="brand-mark">F</span><span>FLOOR<span class="brand-dot">.</span></span><small>ROOM READER / 01</small></a>
+      <a class="brand" href="#" aria-label="MoveMe home"><span class="brand-mark">M</span><span>MoveMe<span class="brand-dot">.</span></span><small>ROOM READER / 01</small></a>
       <div class="event-line"><span class="live-dot"></span><span id="eventTitle">SOUND CHECK</span><span class="event-sep">/</span><span id="tierLabel">BEGINNER</span></div>
       <div class="top-actions"><button class="icon-button" id="helpButton" aria-label="Help">?</button><button class="sound-toggle" id="soundToggle"><span class="sound-icon">◖</span><span id="soundLabel">AUDIO OFF</span></button></div>
     </header>
@@ -21,7 +21,7 @@
           <div class="booth-silhouette"></div>
           <div class="scene-bottom"><div class="crowd-read"><span class="crowd-profile" id="crowdProfile">24–38 · MIXED GENDERS · GLOBAL</span><span class="read-label">ROOM READ</span><strong id="roomRead">Feeling it</strong><span id="roomHint">They're waiting for a confident next move.</span></div><div class="energy-block"><div class="energy-head"><span>ROOM ENERGY</span><b id="energyValue">62</b></div><div class="energy-track"><div id="energyBar" class="energy-fill"></div><i class="target-mark"></i></div><div class="energy-scale"><span>FLAT</span><span>LOCKED IN</span><span>PEAK</span></div></div></div>
         </div>
-        <div class="set-strip"><div class="set-clock"><span class="clock-icon">◷</span><div><small>SET CLOCK</small><strong id="timer">05:00</strong></div></div><div class="set-goal"><span class="goal-icon">✦</span><div><small>TONIGHT'S MISSION</small><strong id="objective">Keep the floor above 45 and finish strong.</strong></div></div><div class="set-controls"><button class="text-button" id="scenarioButton">CHANGE GIG</button><button id="startSet" class="primary-button">START SET <span>↗</span></button></div></div>
+        <div class="set-strip"><div class="set-clock"><span class="clock-icon">◷</span><div><small>SET CLOCK</small><strong id="timer">05:00</strong></div></div><div class="set-goal"><span class="goal-icon">✦</span><div><small>TONIGHT'S MISSION</small><strong id="objective">Keep room energy above 45 and finish strong.</strong></div></div><div class="set-controls"><button class="text-button" id="scenarioButton">CHANGE GIG</button><button id="startSet" class="primary-button">START SET <span>↗</span></button></div></div>
       </section>
 
       <section class="mix-status"><div class="section-label"><span>01</span> LIVE MIX / PIONEER DJ DDJ-800</div><div class="status-message" id="statusMessage"><span class="status-pulse"></span> Load a track on either deck. Read the room before you raise the fader.</div><div class="meter-cluster"><span>MASTER</span><div class="meter"><i id="masterMeter"></i></div><b id="masterDb">−12 dB</b></div></section>
@@ -45,7 +45,7 @@
 
       <section class="mixer-lower"><div class="master-panel"><div class="section-label"><span>02</span> ROOM / PA CONTROL</div><div class="master-controls"><label class="control-card"><span>MASTER LEVEL</span><input type="range" id="master" min="0" max="100" value="65"><b id="masterValue">65%</b><small>Keep peaks out of the red.</small></label><label class="control-card"><span>SUB BALANCE</span><input type="range" id="sub" min="0" max="100" value="48"><b id="subValue">48%</b><small>Room size changes low-end needs.</small></label><label class="control-card"><span>HEADPHONE MIX</span><input type="range" id="headphone" min="0" max="100" value="60"><b id="headphoneValue">60%</b><small>Blend cue and master in your cans.</small></label><button class="headphone-button" id="splitCue"><span>◉</span> SPLIT CUE <b>OFF</b></button></div></div>
         <div class="cross-panel"><div class="section-label"><span>03</span> TRANSITION</div><div class="cross-head"><span>DECK A</span><strong id="mixRead">CENTER</strong><span>DECK B</span></div><input class="crossfader" type="range" id="crossfader" min="0" max="100" value="50" aria-label="Crossfader"><div class="cross-scale"><i></i><i></i><i></i><i></i><i></i></div><div class="quick-actions"><button id="beatmatch">◈ BEATMATCH</button><button id="nextTrack">▣ TRACK SELECT</button></div></div></section>
-      <footer class="footer"><span>FLOOR / TRAIN YOUR ROOM READ</span><span>DDJ-800 INSPIRED · OFFLINE READY</span><button id="downloadGuide">DOWNLOAD / PLAY OFFLINE</button></footer>
+      <footer class="footer"><span>MoveMe / TRAIN YOUR ROOM READ</span><span>DDJ-800 INSPIRED · OFFLINE READY</span><button id="downloadGuide">DOWNLOAD / PLAY OFFLINE</button></footer>
     </main>
   </div>
 
