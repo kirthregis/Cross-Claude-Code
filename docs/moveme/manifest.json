@@ -1,0 +1,11 @@
+{
+  "name": "FLOOR — DJ Room Reader",
+  "short_name": "FLOOR DJ",
+  "description": "Offline-first DDJ-800 mixing and crowd-reading simulator",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0a0b10",
+  "theme_color": "#0a0b10"
+}

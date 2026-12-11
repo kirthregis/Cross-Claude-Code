@@ -16,6 +16,7 @@ export function StudioNav() {
     { href: "/studio", label: arabic ? "الرئيسية" : "Home" },
     { href: "/studio/community", label: arabic ? "فرص" : "Gigs" },
     { href: "/studio/library", label: arabic ? "المكتبة" : "Library" },
+    { href: "/moveme", label: arabic ? "MoveMe" : "MoveMe" },
     { href: "/studio/settings", label: arabic ? "⚙" : "⚙" },
   ];
   return (
