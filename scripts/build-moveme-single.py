@@ -1,10 +1,16 @@
 from pathlib import Path
+import base64
 
 ROOT = Path(__file__).resolve().parents[1]
 APP = ROOT / "public" / "move-me"
 
 html = (APP / "index.html").read_text()
 styles = (APP / "styles.css").read_text()
+crowd_image = base64.b64encode((APP / "assets" / "dance-floor-crowd.jpg").read_bytes()).decode("ascii")
+styles = styles.replace(
+    'url("assets/dance-floor-crowd.jpg")',
+    f'url("data:image/jpeg;base64,{crowd_image}")',
+)
 data = (APP / "game-data.js").read_text()
 app = (APP / "app.js").read_text()
 app = app.replace(
